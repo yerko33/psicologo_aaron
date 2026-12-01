@@ -1,0 +1,6 @@
+{
+  "name": "Ps. Aaron Ruiz Romero — Psicólogo Clínico y Deportivo",
+  "description": "Sitio web oficial de Ps. Aaron Ruiz Romero (psicologoaaronruiz.com). Psicología clínica, deportiva y evaluación cognitiva WISC-V presencial en Osorno y 100% online para todo Chile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
